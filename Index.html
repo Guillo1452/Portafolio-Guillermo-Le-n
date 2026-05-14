@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guillermo León | Software Engineer</title>
+    <link rel="icon" type="image/png" href="Imagenes/logoPequeño.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+    <style>
+        :root {
+            --primary-red: #e60000;
+            --dark-bg: #0a0a0a;
+            --card-bg: #121212;
+            --text-light: #ffffff;
+            --text-gray: #a0a0a0;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            font-family: 'Roboto', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        h1,
+        h2,
+        h3,
+        .navbar-brand {
+            font-family: 'Orbitron', sans-serif;
+            text-transform: uppercase;
+        }
+
+        /* Navbar Custom */
+        .navbar {
+            background-color: rgba(0, 0, 0, 0.9) !important;
+            border-bottom: 2px solid var(--primary-red);
+        }
+
+        .nav-link {
+            color: var(--text-light) !important;
+            font-size: 0.85rem;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-red) !important;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            padding: 100px 0;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            line-height: 1;
+        }
+
+        .hero-surname {
+            color: var(--primary-red);
+            font-weight: bold;
+        }
+
+        .btn-red {
+            background-color: var(--primary-red);
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn-outline-white {
+            border: 1px solid white;
+            color: white;
+            padding: 10px 25px;
+        }
+
+        /* Section Dividers */
+        .section-title {
+            color: var(--primary-red);
+            text-align: center;
+            margin-bottom: 50px;
+            font-size: 1.2rem;
+        }
+
+        /* Services Cards */
+        .service-card {
+            background: transparent;
+            border: none;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .service-icon {
+            font-size: 4rem;
+            color: var(--primary-red);
+            margin-bottom: 15px;
+        }
+
+        /* Skills Icons */
+        .skill-badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        /* Project Cards */
+        .project-card {
+            background-color: var(--card-bg);
+            border: 1px solid #333;
+            border-radius: 0;
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-red);
+        }
+
+        .placeholder-img {
+            background-color: #222;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #555;
+        }
+
+        /* Contact Section */
+        .contact-info i {
+            color: var(--primary-red);
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+
+        footer {
+            background-color: var(--primary-red);
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <p><img src="Imagenes/logoHorizontal.png" height="80" alt="Foto" title="Guillermo León"></p>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certificados">Certificados</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contáctame</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-red btn-sm" href="https://canva.link/tzwmjf38931e1eq" target="_blank">Ver mi CV</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero-section container">
+        <div class="row w-100 align-items-center">
+            <div class="col-lg-6">
+                <h1 class="hero-title">GUILLERMO<br><span class="hero-surname">LEÓN</span></h1>
+                <h4 class="text-white-50 mb-4">SOFTWARE ENGINEER</h4>
+                <p class="mb-5">Soy desarrollador web y de videojuegos, me gusta crear experiencias y nuevas soluciones
+                    para las personas para marcar una diferencia como desarrollador.</p>
+                <div class="d-flex gap-3">
+                    <a href="#proyectos" class="btn btn-red text-uppercase">Proyectos »</a>
+                    <a href="#contacto" class="btn btn-outline-white text-uppercase">Contáctame</a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center mt-5 mt-lg-0">
+                <div class="p-5 border border-secondary d-inline-block">
+                    <p><img src="Imagenes/logoCuadro.png" height="500" alt="Foto" title="Guillermo León"></p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <hr class="border-secondary">
+
+    <section id="servicios" class="py-5">
+        <div class="container">
+            <p class="section-title">— Lo que hago —</p>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="service-card">
+                        <i class="bi bi-code-slash service-icon"></i>
+                        <h5>DESARROLLO WEB</h5>
+                        <p class="small text-white-50">Desarrollo páginas web Full Stack, realizo el backend, frontend y
+                            base de datos.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="service-card">
+                        <i class="bi bi-controller service-icon"></i>
+                        <h5>VIDEOJUEGOS</h5>
+                        <p class="small text-white-50">Desarrollador de juegos indie, me gusta crear experiencias que
+                            conecten con los jugadores.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="service-card">
+                        <i class="bi bi-phone service-icon"></i>
+                        <h5>SOFTWARE A MEDIDA</h5>
+                        <p class="small text-white-50">Software desarrollado a medida para el cliente, adaptando todas
+                            las necesidades.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="service-card">
+                        <i class="bi bi-database service-icon"></i>
+                        <h5>BASE DE DATOS</h5>
+                        <p class="small text-white-50">Diseño y optimización para bases de datos seguras y escalables.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="habilidades" class="py-5 bg-black">
+        <div class="container text-center">
+            <p class="section-title">— Habilidades —</p>
+            <div class="row justify-content-center">
+                <div class="col-6 col-md-auto mx-3">
+                    <div class="skill-badge"><i class="bi bi-filetype-html text-warning"></i> HTML</div>
+                </div>
+                <div class="col-6 col-md-auto mx-3">
+                    <div class="skill-badge"><i class="bi bi-filetype-css text-primary"></i> CSS</div>
+                </div>
+                <div class="col-6 col-md-auto mx-3">
+                    <div class="skill-badge"><i class="bi bi-filetype-js text-warning"></i> JS</div>
+                </div>
+                <div class="col-6 col-md-auto mx-3">
+                    <div class="skill-badge"><i class="bi bi-cup-hot text-danger"></i> JAVA</div>
+                </div>
+                <div class="col-6 col-md-auto mx-3">
+                    <div class="skill-badge"><i class="bi bi-terminal text-info"></i> PYTHON</div>
+                </div>
+                <div class="col-6 col-md-auto mx-3">
+                    <div class="skill-badge"><i class="bi bi-database text-white"></i> SQL</div>
+                </div>
+                <div class="col-6 col-md-auto mx-3">
+                    <div class="skill-badge"><i class="bi bi-browser-chrome text-danger"></i> ANGULAR</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="py-5">
+        <div class="container">
+            <p class="section-title">— Proyectos Realizados —</p>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card project-card h-100">
+                        <div class="placeholder-img"><img src="Imagenes/pixel_jump.png" height="180" alt="PJ"
+                                title="Pixel Jump"></div>
+                        <div class="card-body">
+                            <h5 class="card-title text-white">Pixel Jump</h5>
+                            <p class="card-text small text-white">Juego realizado con POO en Java, es un juego 2D de
+                                plataforma.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card project-card h-100">
+                        <div class="placeholder-img"><img src="Imagenes/eco_warriors.png" height="180" alt="EG"
+                                title="Eco Warriors"></div>
+                        <div class="card-body">
+                            <h5 class="card-title text-white">Eco Warriors</h5>
+                            <p class="card-text small text-white">Proyecto realizado en Unity, juego 2D en vista
+                                isométrica.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card project-card h-100">
+                        <div class="placeholder-img"><img src="Imagenes/RespawnKeys.png" height="180" alt="RK"
+                                title="Respawn Keys"></div>
+                        <div class="card-body">
+                            <h5 class="card-title text-white">Respawn Keys</h5>
+                            <p class="card-text small text-white">E-commerce de llaves de videojuegos hecho en Angular y
+                                Firebase.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre-mi" class="py-5 bg-black">
+        <div class="container">
+            <p class="section-title">— Sobre mí —</p>
+            <div class="row align-items-center">
+                <div class="col-md-6 order-2 order-md-1">
+                    <h3>Pasión por crear experiencias para los usuarios</h3>
+                    <p class="mt-4">Soy desarrollador de Software con experiencia en la creación de proyectos en Angular
+                        y Unity. Me gusta crear experiencias con las cuales los usuarios puedan disfrutar, siempre
+                        centrándome en lo que necesitan.</p>
+                </div>
+                <div class="col-md-6 order-1 order-md-2 text-center mb-4 mb-md-0">
+                    <div class="p-3 border border-secondary d-inline-block">
+                        <p><img src="Imagenes/Foto.jpeg" alt="Foto" title="Guillermo León"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificados" class="py-5">
+        <div class="container text-center">
+            <p class="section-title">— Certificaciones —</p>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <ul class="list-unstyled">
+                        <li class="mb-2">● Java Foundations</li>
+                        <li class="mb-2">● Java Fundamentals</li>
+                        <li class="mb-2">● Java Programming</li>
+                        <li class="mb-2">● MathLab Training</li>
+                        <li class="mb-2">● Excel & PowerBi</li>
+                        <li class="mb-2">● Python Essentials</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-5">
+        <div class="container">
+            <p class="section-title">— Contacto —</p>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div style="border: 1px solid #333; line-height: 0;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15908.11364563467!2d-74.09459520000001!3d4.5888256!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f990f19c36203%3A0x673932788e0f6c20!2sSan%20Crist%C3%B3bal%2C%20Bogot%C3%A1!5e0!3m2!1ses!2sco!4v1715725000000!5m2!1ses!2sco"
+                            width="100%" height="350"
+                            style="border:0; filter: grayscale(100%) invert(92%) contrast(83%);" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+                <div class="col-md-6 d-flex flex-column justify-content-center contact-info">
+                    <div class="mb-3">
+                        <i class="bi bi-telephone-fill"></i> 319 489 35 94
+                    </div>
+                    <div class="mb-3">
+                        <i class="bi bi-envelope-fill"></i> guilloandresleon@gmail.com
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            Copyright © Guillermo León
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
